@@ -4,9 +4,9 @@ A Postcondition is a Block testing the promised execution of the Contract / Meth
 # Examples
 ### `Text>>append:`
 ```SmallTalk
-[ :new :old |
-   new assert:[new beginsWith: old].
-   new assert:[new size >= old size].
+[ :newObj :oldObj |
+   newObj assert:[newObj beginsWith: oldObj].
+   newObj assert:[newObj size >= oldObj size].
 ]
 
 ```
