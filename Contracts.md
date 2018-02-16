@@ -1,6 +1,6 @@
 # What are Contracts?
 
-see [[Contracts-Overview]]
+see [[Contracts-Overview]] and `Contract>>run:With:in:`
 
 # API
 The API is class sided and splits into 2 main parts:
