@@ -1,7 +1,7 @@
 # Welcome to the Contracts wiki!
 
-[[Contracts-Overview]]  
+[[Contracts! an Overview | Contracts-Oveview]]  
 [[Where to start?]]  
-[[Documentation]]  
+[[ClassDocumentation]]  
 [[Design Descisions]]  
 [[Misc]]  
