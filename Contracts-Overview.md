@@ -12,4 +12,4 @@ A full Contract is ONLY executed on extern calls. If an Object calls itself, it 
 Otherwise, if a Contract is executed, when the sender was the Object itself, it can happen that the Invariant triggered the method call itself. The Contract of the called Method would test the Invariant again, which would lead to another method call and so on. To prevent this endless recursion, a complete execution of a Contract is done only on extern calls.
 
 # How to use Contracts?
-Contracts are managed via the [[ContracsBrowser]].
+Contracts are managed via the [[ContractsBrowser]].
