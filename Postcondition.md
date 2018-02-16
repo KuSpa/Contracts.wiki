@@ -2,8 +2,8 @@
 A Postcondition is a Block testing the promised execution of the Contract / Method. The Postcondition provides two parameter for testing that: a Snapshot of the old Objectstate and the new ObjectState. Please keep in mind that the used `copy` Method may differ from class to class.
 
 # Examples
-### `String>>,`
-```Smalltalk
+### `Text>>append:`
+```SmallTalk
 [ :new :old |
    new assert:[new beginsWith: old].
    new assert:[new size >= old size].
