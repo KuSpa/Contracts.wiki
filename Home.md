@@ -2,5 +2,4 @@
 
 [[Contracts! an Overview | Contracts-Overview]]  
 [[ClassDocumentation]]  
-[[Design Descisions]]  
 [[Misc]]  
