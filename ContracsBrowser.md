@@ -1,8 +1,7 @@
 # What is the ContracsBrowser?
 The ContractsBrowser is a advanced Browser to easily add, edit and delete all Contract related Tests (via BlockClosures) to a Method. It extends the Browser of a new Contracts Pane, where the developer can edit the Invariant (when a class is selected) or the Pre- and Postcondition (when a Method is selected). Installation and Deleting of Contracts is done automatically by the Browser and it is NOT recommended to even create a single Contract by your own.
 
-# How to open a ContractsBrowser
-Use 
+# How to open a ContractsBrowser?
 ```Smalltalk 
 ContractsBrowser open.
 ```
