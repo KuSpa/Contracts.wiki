@@ -1,6 +1,6 @@
 # Welcome to the Contracts wiki!
 
-[[Contacts-Overview]]  
+[[Contracts-Overview]]  
 [[Where to start?]]  
 [[Documentation]]  
 [[Design Descisions]]  
