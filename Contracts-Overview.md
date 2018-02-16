@@ -7,7 +7,7 @@ A Contract can test the input parameters, with which the method is called. When 
 After that, the Contract tests, if the Object is in a proper state and is not defect. This is defined in the [[Invariant]] of an Objects class. An Object has to fit the Invariant at all time. After guaranteeing a correct Objectsstate and correct input parameters, the method is executed. Then, the Contract tests with a [[Postcondition]], if the method executed properly and again tests if the Object still fits the Classes Invariant.
 
 # When are Contracts executed?
-A full Contract is ONLY executed on extern calls. If an Object calls itself, it has to know how to behave. The Precondition is tested on every method call, because it has no side effects.
+A full Contract is ONLY executed when the Method call is not sent by an other Contract. If an Object calls itself, it has to know how to behave. The Precondition is tested on every method call, because it has no side effects.
 
 Otherwise, if a Contract is executed, when the sender was the Object itself, it can happen that the Invariant triggered the method call itself. The Contract of the called Method would test the Invariant again, which would lead to another method call and so on. To prevent this endless recursion, a complete execution of a Contract is done only on extern calls.
 
