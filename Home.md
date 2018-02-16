@@ -3,5 +3,5 @@
 [[Overview]]  
 [[Where to start?]]  
 [[Documentation]]  
-[Design Descisions]]  
+[[Design Descisions]]  
 [[Misc]]  
