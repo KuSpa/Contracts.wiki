@@ -7,4 +7,4 @@ ContractsBrowser open.
 ```
 
 # Help, there are two Models in my Browser!!!
-Yes this is intended. In Order to support syntax highlighting for Pre- and Postcondition, I had to split the model. The `ContractsModel` is just for providing an independent Model for the Styler's stylesettings. Furthermore it encapsulates contractspecific browserevents.
+Yes this is intended. In Order to support syntax highlighting for Pre- and Postconditions, I had to split the model. The `ContractsModel` is just for providing an independent Model for the Styler's stylesettings. Furthermore it encapsulates contractspecific browserevents.
