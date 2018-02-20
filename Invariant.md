@@ -16,6 +16,6 @@ The Invariant is a Block, that testifies the correct state for all Objects a a C
 ### Fallback then debug
 ```Smalltalk
 [ :obj | obj hasValidState ifFalse:
-                [obj := obj repair.
+                [obj repair.
                  obj assert: obj hasValidState]]
 ```
